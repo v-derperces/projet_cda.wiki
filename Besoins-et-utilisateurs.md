@@ -2,67 +2,48 @@
 
 ## Besoins identifiés
 
-* Préparer le déroulement d'un spectacle
+* Gérer et maintenir les plannings
 
-L'organisateur doit pouvoir préparer le déroulement du spectacle avant le jour de la représentation et avoir une vision globale des différents passages prévus.
+Le responsable doit pouvoir gérer les plannings des salariés et les maintenir à jour lorsque des changements ont lieu.
 
-* Organiser l'ordre de passage
+* Visualiser ses horaires de travail
 
-L'organisateur doit pouvoir définir l'ordre des différents passages et le modifier facilement lorsque cela est nécessaire.
+Le salarié doit pouvoir voir son planning facilement et voir les heures pointées si l'entreprise utilise le pointage.
 
-* Identifier les participants aux différents passages
+* Signaler et traiter les anomalies
 
-L'organisateur doit pouvoir indiquer le nombre de participants à un passage et identifier les participants qui doivent être suivis individuellement lorsqu'ils participent à plusieurs passages ou ont des contraintes particulières.
+Hora peut détecter les anomalies liées aux pointages. Le salarié doit également pouvoir signaler une anomalie, même si elle n'a pas été détectée automatiquement par Hora.
 
-* Détecter les conflits
+Le responsable doit pouvoir consulter les anomalies et signalements et effectuer une correction si nécessaire.
 
-L'organisateur doit pouvoir être averti lorsqu'un changement dans le programme crée un conflit : participant indisponible, temps de transition insuffisant, matériel déjà utilisé ou autre contrainte connue de l'application.
+* Diffuser les planning
 
-* Anticiper les transitions
+Le salarié doit être notifié lorsqu'un planning lui est attribué ou est modifié.
 
-Certains passages demandent de modifier la configuration de la scène, d'installer du matériel ou de préparer les participants. L'organisateur doit pouvoir prendre en compte le temps nécessaire entre deux passages.
-
-* Centraliser les informations
-
-Les informations utiles au déroulement du spectacle doivent être regroupées au même endroit pour éviter de devoir les retrouver dans plusieurs tableaux ou documents.
-
-* Produire le programme du spectacle
-
-Une fois l'ordre de passage défini, l'organisateur doit pouvoir obtenir un programme qui reprend le déroulement prévu du spectacle.
+Salarié et responsable ont accès à la même version à jour du planning.
 
 ## Types d'utilisateurs
 
-* Organisateur
+* Responsable / manager
 
-L'organisateur est l'utilisateur principal de Stage Flow.
+L'utilisateur qui créé et gère les plannings des salariés. Il peut affecter les salariés concernés aux horaires planifiés.
 
-Il doit pouvoir créer et préparer un spectacle, ajouter les différents passages, renseigner leurs contraintes, organiser leur ordre et consulter les conflits détectés.
+* Salarié
 
-Son objectif principal est d'obtenir un déroulement cohérent et réalisable du spectacle.
+Utilisateur qui consulte son planning et ses heures enregistrées.
 
-* Professeur / intervenant
-
-Un professeur ou un intervenant peut avoir besoin de consulter le programme du spectacle et les passages qui concernent ses élèves ou ses groupes.
-Il ne peut que consulter le programme mais par faire de modifications dessus.
-
-* Administrateur
-
-L'administrateur assure la gestion de l'application et des comptes utilisateurs. Il dispose d'actions qui ne sont pas accessibles aux autres utilisateurs.
+Si l'entreprise utilise le pointage, le salarié effectue ses pointages depuis une borne présente dans l'entreprise. Il peut ensuite consulter ses pointages depuis son espace Hora.
 
 ## Accès et rôles
 
 * Utilisateur non authentifié
 
-Un utilisateur non authentifié n'a aucun accès à Stage Flow.
+Un utilisateur non authentifié n'a aucun accès à Hora.
 
-* Organisateur
+* Responsable
 
-Un organisateur authentifié peut créer et gérer ses spectacles et accéder aux fonctionnalités liées à leur préparation.
+Un responsable authentifié peut créer des fiches salarié et gérer les plannings. Il peut consulter et traiter les anomalies et effectuer des corrections si nécessaire.
 
-* Professeur / intervenant
+* Salarié
 
-Un professeur ou un intervenant authentifié peut consulter les programmes auxquels il a accès sans pouvoir modifier leur organisation.
-
-* Administrateur
-
-L'administrateur dispose des droits pour la gestion de l'application et des utilisateurs.
+Un salarié authentifié peut consulter son planning et, lorsque le pointage est utilisé, ses pointages. Il peut signaler une anomalie sur ses informations sans pouvoir les corriger directement.

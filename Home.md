@@ -1,50 +1,57 @@
-# Stage Flow
+# Hora
 
-Stage Flow est une application qui permet de préparer et coordonner le déroulement d'une représentation ou d'un spectacle.
+Hora est un outil destiné aux responsables et salariés pour s'assurer qu'il n'y a qu'une seule source de vérité concernant les horaires prévus et enregistrées des employés. 
 
 ## Problématique
 
-Certaines écoles de musique et structures organisant des spectacles utilisent encore des tableurs Excel pour organiser l'ordre de passage des participants. Ces outils permettent de construire un planning, mais prennent difficilement en compte les différentes contraintes liées au déroulement réel du spectacle.
+Ajourd'hui, certains salariés reçoivent leur plannings sous format papier, individuelement ou collectif affiché ou encore sous format pdf par email.
 
-Par exemple, un groupe de rock peut passer juste après un ensemble de cordes. Il faut retirer les chaises et les pupitres, puis installer une batterie et des amplis avant que le groupe suivant puisse commencer. L'ordre prévu semble correct, mais ne laisse pas forcément assez de temps pour changer la configuration de la scène.
+Mais un planning papier peut se perdre ou être détruit sans s'en rendre compte.
 
-Un autre problème peut concerner les participants. Amine joue dans l'orchestre à 18h00, puis a un solo prévu à 19h00. Mais il doit impérativement quitter le spectacle à 19h45 au plus tard. À la suite d'un changement dans l'ordre de passage, son solo est déplacé à 20h00, à un moment où il n'est plus disponible. Le planning semble cohérent, mais Amine n'est plus disponible pour y participer.
+Un planning collectif affiché peut avoir été modifié après qu'on ait pris une photo, et on se retrouve avec un planning erroné.
 
-Le matériel peut également créer des conflits. Deux groupes utilisent par exemple le même piano numérique. Le premier joue dans la salle principale tandis que le suivant est prévu sur une autre scène. Le planning peut sembler possible en regardant uniquement les horaires et les participants, alors que le même piano ne peut pas être disponible aux deux endroits.
+Il est également difficile de s'y retrouver lorsqu'on doit aller chercher son planning dans ses mails.
 
-Ces informations peuvent être dans différents tableaux ou connues des organisateurs sans que les liens entre elles soient visibles. Plus le spectacle contient de participants, de passages, de matériel et de contraintes, plus il devient difficile de vérifier que l'ensemble du programme est cohérent.
+Pour les responsables, c'est un réel combat de s'assurer que tous les salariés ont une version à jour du planning car une absence impacte généralement toute l'organisation et l'équipe.
+
+Les informations liées aux horaires de travail sont dispersées. Il important de savoir de savoir ce qui est prévu, ce qui a réellement été enregistré et ce qui doit être corrigé.
 
 ## Solution proposée
 
-Stage Flow permet de centraliser les informations qui sont nécessaires à l'organisation d'un spectacle : les différents passages, les participants, les instruments ou le matériel utilisé, ainsi que les contraintes éventuelles.
+Hora propose une version unique et à jour du planning aux salariés.
 
-L'organisateur construit lui-même l'ordre de passage. À partir des informations renseignées, Stage Flow analyse cet ordre et détecte les conflits qui ne sont pas forcément visibles dans un simple planning.
+Le responsable créé le planning et l'assigne à un employé.
 
-Par exemple, Stage Flow peut signaler qu'un participant est prévu dans deux passages trop rapprochés, qu'un même matériel est nécessaire à deux endroits différents ou qu'un changement de configuration de scène demande plus de temps que prévu.
+Un email est automatiquement envoyé au salarié concerné lorsqu'un nouveau planning est mis à disposition ou lorsqu'il y a eu des modifications.
 
-L'objectif est d'aider l'organisateur à construire un déroulement cohérent avant le jour du spectacle et à identifier plus facilement les problèmes lorsqu'un passage est déplacé ou modifié.
+Il n'y a plus de planning perdu ou non à jour.
+
+Une fois le planning établi, il est possible de voir ce qui est réellement enregistré et signaler les écarts entre le planning et les heures enregistrées.
+
+En effet, pour les entreprises qui utilisent le pointage, Hora peut justement gérer le pointage des employés et détecter les anomalies :
+- Pointage manquant sur la période planifiée. Par exemple un employé oublie de pointer à sa prise de poste ou en fin de service. Ou alors il n'y a pas de pointage du tout
+- Pointage sur une période non plannifiée. Un employé qui n'est pas censé travailler ce jour là. Il pourrait s'agir d'un service supplémentaire pour remplacer un autre.
+- Plusieurs pointages bizarres. Par exemple un pointage à 08h02 puis un autre à 08h05.
+
+Le salarié concerné peut donc signaler l'anomalie et/ou le responsable peut corriger.
 
 ## Public visé
 
-Écoles de musique et personnes en charge d'organiser des spectacles ou des représentations.
+Toute entreprise qui a besoin de communiquer les plannings aux salariés et dans laquelle le planning varie pour les salariés (ex : restauration, commerce).
 
 ## Objectifs du projet
 
-* Faciliter la préparation et l'organisation d'un spectacle.
-* Centraliser les informations nécessaires à son déroulé.
-* Détecter les conflits entre les différents passages.
-* Prendre en compte les contraintes et les temps de transition.
-* Avoir une vision claire du déroulement prévu.
+* Centraliser les plannings pour que les responsables et salariés aient une la même version et toujours à jour.
+* Détection des anomalies
+* Prévenir les salariés concernés en cas de modification sur le planning.
+* Permettre au salarié de voir ses propres pointages
 
 ## Périmètre
 
-Stage Flow se concentre sur la préparation et la coordination du déroulement d'un spectacle.
+Hora se concentre sur la gestion et la diffusion des horaires de travail entre les responsables et salariés.
+Il porte aussi sur la gestion des pointages lorsqu'une entreprise utilise ce mode de fonctionnement et permet le traitement des anomalies associées.
 
-Le périmètre initial comprend :
-
-* la création et la préparation d'un spectacle
-* la gestion des participants et des passages
-* la construction de l'ordre de passage
-* la gestion des temps de transition
-* la détection des conflits dans le déroulement prévu
-* la génération d'un programme pour le spectacle.
+Il ne gèrera pas :
+* La paie,
+* Le recrutement,
+* La gestion RH
