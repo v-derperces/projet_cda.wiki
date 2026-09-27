@@ -55,8 +55,11 @@ Pour le pointage
 | | Signaler une anomalie                                                    |
 | | Consulter et traiter une anomalie en tant que responsable                |
 | | Corriger les données erronées et recalculer les informations concernées  |
-| Should have |                                                              |
+| | Renseigner ses disponibilités et indisponibilités                        |
+| | Consulter les disponibilités et indisponibilités des salariés lors de la création du planning |
+| | Détecter les conflits entre les horaires planifiés et les disponibilités ou indisponibilités  |
 | | Enregistrer un planning en brouillon avant sa publication                |
+| Should have |                                                              |
 | | Consulter les pointages des salariés en tant que responsable             |
 | | Suivre le traitement d'un signalement                                    |
 | | Conserver l'historique des corrections apportées aux pointages           |
@@ -66,6 +69,7 @@ Pour le pointage
 | | Activer ou désactiver le module de pointage selon l'entreprise           |
 | | Configurer le fonctionnement du pointage des pauses                      |
 | | Permettre au salarié de consulter l'historique de ses signalements       |
+| | Dupliquer un planning existant                                           |
 | Won't have                                                                 |
 | | Calcul de la paie                                                        |
 | | Calcul et qualification des heures supplémentaires                       |
